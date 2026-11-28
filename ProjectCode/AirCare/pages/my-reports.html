@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport"
+            content="width=device-width, initial-scale=1.0">
+
+        <title>airCare - My Reports</title>
+
+        <!-- BOOTSTRAP ICONS -->
+
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+        <!-- CSS -->
+
+        <link rel="stylesheet"
+            href="../css/style.css">
+
+        <link rel="manifest"
+            href="../manifest.json">
+
+    </head>
+
+    <body>
+
+        <div class="phone-container">
+
+            <header class="top-profile-bar">
+
+                <!-- BACK BUTTON -->
+
+                <a href="community-feed.html"
+                    class="back-btn">
+
+                    <i class="bi bi-chevron-left"></i>
+
+                </a>
+
+                <!-- TITLE -->
+
+                <h3>
+
+                    My Reports
+
+                </h3>
+
+                <!-- RIGHT ICON -->
+
+                <div class="top-report-icon">
+
+                    📝
+
+                </div>
+
+            </header>
+
+            <!-- SUBTITLE -->
+
+            <div style="
+            padding:0 22px 18px;
+            margin-top:-2px;
+        ">
+
+                <p style="
+                font-size:12px;
+                color:#6b7c93;
+                line-height:1.5;
+                margin:0;
+            ">
+
+                    View and manage your submitted pollution reports
+
+                </p>
+
+            </div>
+
+            <!-- TAB -->
+
+            <div class="tab-container">
+
+                <a href="community-feed.html"
+                    class="tab-btn">
+
+                    All Reports
+
+                </a>
+
+                <a href="my-reports.html"
+                    class="tab-btn active">
+
+                    My Submissions
+
+                </a>
+
+            </div>
+
+            <!-- REPORT LIST -->
+
+            <main class="feed-scroll-area"
+                id="myReportsContainer">
+
+            </main>
+
+            <!-- BOTTOM NAVIGATION -->
+
+            <div class="modern-bottom-nav">
+
+                <!-- HOME -->
+
+                <a href="home.html"
+                    class="modern-nav">
+
+                    <i class="bi bi-house-fill"></i>
+
+                    <span>Home</span>
+
+                </a>
+
+                <!-- DASHBOARD -->
+
+                <a href="dashboard.html"
+                    class="modern-nav">
+
+                    <i class="bi bi-bar-chart-fill"></i>
+
+                    <span>Dashboard</span>
+
+                </a>
+
+                <!-- MAP -->
+
+                <a href="map.html"
+                    class="modern-nav middle-nav">
+
+                    <i class="bi bi-cloud-haze2-fill"></i>
+
+                </a>
+
+                <!-- COMMUNITY -->
+
+                <a href="home.html"
+                    class="modern-nav active-modern-nav">
+
+                    <i class="bi bi-people-fill"></i>
+
+                    <span>Community</span>
+
+                </a>
+
+                <!-- PROFILE -->
+
+                <a href="profile.html"
+                    class="modern-nav">
+
+                    <i class="bi bi-person-fill"></i>
+
+                    <span>Profile</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- SCRIPT -->
+
+        <script src="../js/community.js"></script>
+<script>
+
+if("serviceWorker" in navigator){
+
+    navigator.serviceWorker.register(
+        "/service-worker.js"
+    )
+
+    .then((registration) => {
+
+        console.log(
+            "Service Worker Registered",
+            registration
+        );
+
+    })
+
+    .catch((error) => {
+
+        console.log(
+            "Service Worker Failed",
+            error
+        );
+
+    });
+
+}
+
+</script>
+    </body>
+
+</html>

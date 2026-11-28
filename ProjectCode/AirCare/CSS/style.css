@@ -1,0 +1,1660 @@
+/* ===================================================== */
+/* ===================== GLOBAL ======================== */
+/* ===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom,
+            #CAF0F8,
+            #90E0EF);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+
+/* ===================================================== */
+/* ================= PHONE CONTAINER =================== */
+/* ===================================================== */
+.phone-container {
+
+    width: 100%;
+
+    max-width: 430px;
+
+    min-height: 100vh;
+
+    margin: auto;
+
+    background: #DDF6FD;
+
+    position: relative;
+
+    overflow-x: hidden;
+
+    padding-bottom: 100px;
+
+}
+
+/* ===================================================== */
+/* ==================== AUTH PAGE ====================== */
+/* ===================================================== */
+
+.auth-top-section {
+    text-align: center;
+    padding: 40px 25px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* ========================= */
+/* LOGO */
+/* ========================= */
+
+.logo-circle {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    animation: float 3s ease-in-out infinite;
+}
+
+.logo-circle i {
+    font-size: 60px;
+    color: #0077B6;
+}
+
+/* ===================================================== */
+/* ===================== AUTH TITLE ==================== */
+/* ===================================================== */
+
+.auth-title {
+    color: #0077B6;
+    font-size: 35px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.auth-subtitle {
+    color: #555;
+    font-size: 15px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+
+/* ===================================================== */
+/* ===================== AUTH CARD ===================== */
+/* ===================================================== */
+
+.auth-card {
+    background: white;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 35px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    animation: slideUp 0.7s ease;
+}
+
+
+/* ===================================================== */
+/* ======================== INPUT ====================== */
+/* ===================================================== */
+
+.form-label {
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: #333;
+}
+
+.input-group {
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.input-group-text {
+    background: #F4FBFE;
+    border: none;
+    padding: 15px;
+    color: #0077B6;
+}
+
+.form-control {
+    border: none;
+    padding: 15px;
+    background: white;
+}
+
+.form-control:hover {
+    background: #F8FDFF;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    background: white;
+}
+
+/* ========================= */
+/* FILE INPUT */
+/* ========================= */
+
+input[type="file"] {
+    background: #F4FBFE;
+    border: none;
+    border-radius: 18px;
+    padding: 12px;
+    color: #555;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+input[type="file"]::file-selector-button {
+    background: #0077B6;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 12px;
+    margin-right: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+input[type="file"]::file-selector-button:hover {
+    background: #023E8A;
+}
+
+
+/* ===================================================== */
+/* ======================= CHECKBOX ==================== */
+/* ===================================================== */
+
+.form-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-check-input {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #0077B6;
+    cursor: pointer;
+}
+
+.form-check-input:checked {
+    background: #0077B6;
+    border-color: #0077B6;
+}
+
+.form-check-label {
+    color: #555;
+    font-size: 14px;
+}
+
+
+/* ===================================================== */
+/* ========================= LINKS ===================== */
+/* ===================================================== */
+
+.forgot-link {
+    text-decoration: none;
+    color: #0077B6;
+    font-size: 14px;
+}
+
+.register-link {
+    text-align: center;
+    margin-top: 25px;
+    color: #555;
+    font-size: 15px;
+}
+
+.register-link a {
+    text-decoration: none;
+    color: #0077B6;
+    font-weight: 600;
+}
+
+
+/* ===================================================== */
+/* ======================== BUTTON ===================== */
+/* ===================================================== */
+
+.login-btn,
+.logout-btn {
+    width: 100%;
+    border: none;
+    padding: 16px;
+    border-radius: 18px;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.login-btn {
+    background: #0077B6;
+}
+
+.login-btn:hover {
+    background: #023E8A;
+}
+
+.logout-btn {
+    background: #FF4D6D;
+}
+
+.logout-btn:hover {
+    background: #E63956;
+}
+
+
+/* ===================================================== */
+/* ==================== PROFILE PAGE =================== */
+/* ===================================================== */
+
+.top-profile-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 20px;
+}
+
+.top-profile-bar h3 {
+    color: #0077B6;
+    font-weight: 600;
+    margin: 0;
+}
+
+
+/* PROFILE BUTTON */
+
+.back-btn,
+.setting-btn {
+    width: 45px;
+    height: 45px;
+    border-radius: 15px;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: #0077B6;
+    font-size: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+
+/* PROFILE MAIN */
+.profile-section-main {
+    text-align: center;
+    padding: 10px 20px 8px;
+}
+
+.profile-image-box {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.profile-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.profile-name {
+    color: #0077B6;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.profile-email {
+    color: #666;
+    font-size: 15px;
+}
+
+
+/* ===================================================== */
+/* ===================== PROFILE CARD ================== */
+/* ===================================================== */
+
+.profile-card {
+    background: white;
+    margin: 20px;
+    border-radius: 35px;
+    padding: 10px 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.profile-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #F1F1F1;
+}
+
+.profile-item:last-child {
+    border-bottom: none;
+}
+
+.profile-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.profile-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 18px;
+    background: #EAF9FF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #0077B6;
+    font-size: 22px;
+}
+
+.profile-item h5 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+}
+
+.profile-item p {
+    margin: 0;
+    font-size: 13px;
+    color: #777;
+}
+
+.profile-item .bi-chevron-right {
+    color: #999;
+    font-size: 18px;
+}
+
+.logout-container {
+    padding: 10px 20px 40px;
+}
+
+
+/* ===================================================== */
+/* ==================== SETTINGS PAGE ================== */
+/* ===================================================== */
+
+.form-switch .form-check-input {
+    width: 45px;
+    height: 24px;
+}
+
+
+/* ===================================================== */
+/* ======================= ANIMATION =================== */
+/* ===================================================== */
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+/* ===================================================== */
+/* ===================== home.html ===================== */
+/* ===================================================== */
+
+.modern-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 22px 20px;
+}
+
+.modern-title {
+    color: #0077B6;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.modern-subtitle {
+    color: #666;
+    font-size: 14px;
+}
+
+
+/* PROFILE BUTTON */
+.modern-profile-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: #0077B6;
+    font-size: 20px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    margin-top: -8px;
+}
+
+
+/* ===================================================== */
+/* ======================= AQI CARD ==================== */
+/* ===================================================== */
+
+.modern-aqi-card {
+    margin: 0 20px 28px;
+    padding: 28px;
+    border-radius: 35px;
+    background: linear-gradient(135deg,
+            #0096C7,
+            #48CAE4);
+    color: white;
+    box-shadow: 0 15px 30px rgba(0, 119, 182, 0.25);
+}
+
+.aqi-top-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.aqi-small-text {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.location-text {
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+.modern-aqi-number {
+    font-size: 60px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.modern-status {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 16px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.2);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* AQI ICON */
+
+.aqi-cloud-icon {
+    width: 85px;
+    height: 85px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+}
+
+
+/* AQI INFO */
+
+.aqi-bottom-section {
+    margin-top: 25px;
+    display: flex;
+    gap: 12px;
+}
+
+.mini-aqi-box {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 18px;
+    padding: 14px;
+    text-align: center;
+}
+
+.mini-aqi-box p {
+    margin: 0;
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+.mini-aqi-box h5 {
+    margin-top: 6px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+/* HEALTH WARNING */
+
+.health-warning {
+    margin-top: 22px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 14px;
+    border-radius: 16px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* LIVE UPDATE */
+
+.live-update {
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+@keyframes liveBlink {
+    0% {
+        opacity: 0.3;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0.3;
+    }
+}
+
+.live-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #00FF95;
+    animation: liveBlink 1s infinite;
+}
+
+
+/* ===================================================== */
+/* ==================== QUICK ACCESS =================== */
+/* ===================================================== */
+
+.quick-title {
+    padding: 0 22px 18px;
+}
+
+.quick-title h3 {
+    color: #0077B6;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* ===================================================== */
+/* ====================== MENU CARD ==================== */
+/* ===================================================== */
+
+.modern-menu-card {
+
+    background: rgba(255, 255, 255, 0.7);
+
+    backdrop-filter: blur(10px);
+
+    border-radius: 30px;
+
+    padding: 25px 18px;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: #333;
+
+    min-height: 175px;
+
+    height: 100%;
+
+    transition: 0.3s;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+
+}
+
+
+.modern-menu-card:hover {
+
+    transform: translateY(-6px);
+
+    color: #0077B6;
+
+}
+
+
+/* ===================================================== */
+/* ====================== ICON BOX ===================== */
+/* ===================================================== */
+
+.modern-icon-box {
+
+    width: 78px;
+
+    height: 78px;
+
+    border-radius: 26px;
+
+    background: linear-gradient(135deg,
+            #CAF0F8,
+            #90E0EF);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    margin-bottom: 18px;
+
+    font-size: 34px;
+
+    color: #0077B6;
+
+    flex-shrink: 0;
+
+}
+
+
+/* ===================================================== */
+/* ======================== TITLE ====================== */
+/* ===================================================== */
+
+.modern-menu-card h5 {
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    margin: 0;
+
+    line-height: 1.5;
+
+}
+
+
+/* ===================================================== */
+/* ==================== MOBILE DESIGN ================== */
+/* ===================================================== */
+
+@media(max-width:576px) {
+
+    .modern-menu-card {
+
+        border-radius: 26px;
+
+        padding: 22px 14px;
+
+        min-height: 165px;
+
+    }
+
+    .modern-icon-box {
+
+        width: 68px;
+
+        height: 68px;
+
+        border-radius: 22px;
+
+        font-size: 28px;
+
+        margin-bottom: 15px;
+
+    }
+
+    .modern-menu-card h5 {
+
+        font-size: 14px;
+
+    }
+
+}
+
+
+/* ===================================================== */
+/* ==================== TABLET DESIGN ================== */
+/* ===================================================== */
+
+@media(min-width:577px) and (max-width:991px) {
+
+    .modern-menu-card {
+
+        min-height: 190px;
+
+    }
+
+}
+
+
+/* ===================================================== */
+/* ==================== DESKTOP DESIGN ================= */
+/* ===================================================== */
+
+@media(min-width:992px) {
+
+    .modern-menu-card {
+
+        min-height: 220px;
+
+        border-radius: 34px;
+
+        padding: 30px 20px;
+
+    }
+
+    .modern-icon-box {
+
+        width: 90px;
+
+        height: 90px;
+
+        border-radius: 28px;
+
+        font-size: 38px;
+
+        margin-bottom: 22px;
+
+    }
+
+    .modern-menu-card h5 {
+
+        font-size: 18px;
+
+    }
+
+}
+
+/* ===================================================== */
+/* ===================== BOTTOM NAV ==================== */
+/* ===================================================== */
+
+.modern-bottom-nav {
+    position: fixed;
+    bottom: 18px;
+    width: 92%;
+    max-width: 390px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(14px);
+    border-radius: 30px;
+    padding: 14px 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.modern-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #777;
+    font-size: 11px;
+    font-weight: 500;
+    gap: 5px;
+    transition: 0.3s;
+}
+
+.modern-nav i {
+    font-size: 22px;
+}
+
+.modern-nav:hover {
+    color: #0077B6;
+}
+
+.active-modern-nav {
+    color: #0077B6;
+}
+
+
+/* CENTER NAVIGATION ACCENT BUTTON */
+
+.middle-nav {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: linear-gradient(135deg,
+            #0096C7,
+            #48CAE4);
+    color: white !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -45px;
+    box-shadow: 0 12px 25px rgba(0, 119, 182, 0.35);
+}
+
+.middle-nav i {
+    font-size: 30px;
+}
+
+/* ===================================================== */
+/* ================= COMMUNITY SYSTEM ================== */
+/* ===================================================== */
+
+/* Beautiful Tab Selector matching the soft container accents */
+.tab-container {
+    display: flex;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    padding: 6px;
+    border-radius: 20px;
+    margin: 0 20px 24px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.03);
+}
+
+.tab-btn {
+    flex: 1;
+    text-align: center;
+    padding: 12px;
+    text-decoration: none;
+    color: #5c758d;
+    font-weight: 600;
+    font-size: 14px;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.tab-btn.active {
+    background: #ffffff;
+    color: #0096C7;
+    /* Inherited from your master blue panel */
+    box-shadow: 0 4px 12px rgba(0, 150, 199, 0.15);
+}
+
+/* Scroll Area Frame */
+.feed-scroll-area {
+    padding: 0 20px 140px 20px;
+    /* Protected space above navbar */
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-height: calc(100vh - 180px);
+    overflow-y: auto;
+}
+
+.feed-scroll-area::-webkit-scrollbar {
+    display: none;
+}
+
+/* Rich Vibrant Cards inspired by your home screen widget */
+.community-card {
+    background: linear-gradient(135deg, #0096C7 0%, #48CAE4 100%);
+    border-radius: 35px;
+    /* Matches your dashboard curves perfectly */
+    padding: 24px;
+    color: white;
+    box-shadow: 0 12px 25px rgba(0, 150, 199, 0.2);
+    animation: slideUp 0.5s ease both;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.card-top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.card-location {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Translucent Pill Status Tags matching your "Loading..." elements */
+.status-badge {
+    padding: 6px 14px;
+    border-radius: 15px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(5px);
+    color: white;
+}
+
+.card-time-marker {
+    font-size: 12px;
+    opacity: 0.85;
+    margin-bottom: 14px;
+}
+
+/* Crisp Rounded Proof Image Cards */
+.attached-report-img {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 14px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.card-description {
+    font-size: 14px;
+    color: white;
+    line-height: 1.5;
+    opacity: 0.95;
+}
+
+/* Forms and Interactive Upload Containers */
+.media-uploader-box {
+    border: 2px dashed #48CAE4;
+    border-radius: 22px;
+    padding: 24px;
+    text-align: center;
+    background: #F4FBFE;
+    margin-bottom: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.media-uploader-box:hover {
+    background: #EAF9FF;
+    border-color: #0096C7;
+}
+
+.image-preview-render {
+    width: 100%;
+    max-height: 160px;
+    object-fit: cover;
+    border-radius: 16px;
+    display: none;
+    margin-top: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.delete-report-trigger {
+    color: #FFD6DB;
+    background: rgba(255, 255, 255, 0.15);
+    border: none;
+    padding: 8px 14px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 16px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: 0.2s;
+}
+
+.delete-report-trigger:hover {
+    background: rgba(255, 77, 109, 0.25);
+    color: white;
+}
+
+/* Automated Multi-Column Grid Adaptation for Widescreen Desktops */
+@media (min-width: 769px) {
+    .feed-scroll-area {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 20px;
+        max-height: 580px;
+    }
+}
+
+/* ========================= */
+/* MAP */
+/* ========================= */
+
+#pickerMap {
+
+    height: 180px;
+
+    border-radius: 22px;
+
+    border: 2px solid #EAF9FF;
+
+    margin-top: 10px;
+
+}
+
+.map-note {
+
+    font-size: 11px;
+
+    color: #0077B6;
+
+    margin-top: 6px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 5px;
+
+}
+
+
+/* ========================= */
+/* UPLOAD BOX */
+/* ========================= */
+
+.media-uploader-box {
+
+    padding: 20px;
+
+    border: 2px dashed #CDEFFA;
+
+    border-radius: 22px;
+
+    background: #F8FDFF;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.media-uploader-box:hover {
+
+    background: #EEF9FE;
+
+}
+
+.image-preview-render {
+
+    width: 100%;
+
+    border-radius: 16px;
+
+    margin-top: 12px;
+
+    display: none;
+
+}
+
+
+/* ========================= */
+/* FORM */
+/* ========================= */
+
+.form-group {
+
+    margin-bottom: 18px;
+
+}
+
+/* ========================= */
+/* TOP RIGHT ICON */
+/* ========================= */
+
+.top-report-icon {
+
+    width: 45px;
+    height: 45px;
+
+    border-radius: 14px;
+
+    background: #EAF9FF;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    color: #0077B6;
+
+    font-size: 18px;
+
+}
+
+/* ===================================================== */
+/* ================= NEARBY PAGE ======================= */
+/* ===================================================== */
+
+
+/* ===================================================== */
+/* SEARCH */
+/* ===================================================== */
+
+.nearby-search-wrapper {
+
+    padding: 0 20px 18px;
+
+}
+
+
+.nearby-search-box {
+
+    width: 100%;
+
+    height: 56px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 0 18px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+
+}
+
+
+.nearby-search-box i {
+
+    color: #0096C7;
+
+    font-size: 14px;
+
+}
+
+
+.nearby-search-input {
+
+    width: 100%;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    font-size: 14px;
+
+    color: #333;
+
+}
+
+
+.nearby-search-input::placeholder {
+
+    color: #999;
+
+}
+
+/* ICON */
+
+.nearby-search-wrapper .input-group-text {
+
+    height: 56px;
+
+    border: none !important;
+
+    background: white !important;
+
+    color: #0096C7;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 0 18px;
+
+    font-size: 14px;
+
+}
+
+
+/* INPUT */
+
+.nearby-search-wrapper .form-control {
+
+    flex: 1;
+
+    height: 56px;
+
+    border: none !important;
+
+    outline: none !important;
+
+    box-shadow: none !important;
+
+    background: white !important;
+
+    color: #333 !important;
+
+    font-size: 14px;
+
+    padding: 0;
+
+}
+
+
+/* REMOVE ALL FOCUS EFFECT */
+
+.nearby-search-wrapper .form-control:focus {
+
+    border: none !important;
+
+    outline: none !important;
+
+    box-shadow: none !important;
+
+    background: white !important;
+
+}
+
+
+/* PLACEHOLDER */
+
+.nearby-search-wrapper .form-control::placeholder {
+
+    color: #999;
+
+}
+
+
+/* ===================================================== */
+/* MAP */
+/* ===================================================== */
+
+.nearby-map-wrapper {
+
+    padding: 0 20px 22px;
+
+}
+
+
+#nearbyMap {
+
+    width: 100%;
+
+    height: 240px;
+
+    border-radius: 28px;
+
+    overflow: hidden;
+
+    border: 3px solid #EAF9FF;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+
+}
+
+
+/* LEAFLET FIX */
+
+.leaflet-container {
+
+    width: 100%;
+
+    height: 100%;
+
+    border-radius: 28px;
+
+}
+
+.leaflet-top,
+.leaflet-bottom {
+
+    z-index: 1 !important;
+
+}
+
+
+/* ===================================================== */
+/* GPS BUTTON */
+/* ===================================================== */
+
+.nearby-gps-wrapper {
+
+    padding: 0 20px 25px;
+
+}
+
+
+.nearby-btn {
+
+    padding: 15px;
+
+    border-radius: 18px;
+
+    font-size: 15px;
+
+    box-shadow: 0 8px 18px rgba(0, 119, 182, 0.18);
+
+}
+
+
+.nearby-btn i {
+
+    margin-right: 8px;
+
+}
+
+
+/* STATUS TEXT */
+
+.nearby-status-text {
+
+    text-align: center;
+
+    font-size: 12px;
+
+    color: #5c758d;
+
+    margin-top: 10px;
+
+    line-height: 1.5;
+
+}
+
+
+/* ===================================================== */
+/* RESULT TITLE */
+/* ===================================================== */
+
+.quick-title {
+
+    padding: 0 22px 18px;
+
+}
+
+
+.quick-title h3 {
+
+    color: #0077B6;
+
+    font-size: 22px;
+
+    font-weight: 700;
+
+}
+
+
+/* ===================================================== */
+/* STATION LIST */
+/* ===================================================== */
+
+.nearby-station-list {
+
+    padding: 0 20px 120px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+
+}
+
+
+/* ===================================================== */
+/* STATION CARD */
+/* ===================================================== */
+
+.station-card {
+
+    background: white;
+
+    border-radius: 28px;
+
+    padding: 20px;
+
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.06);
+
+    border-left: 6px solid #0096C7;
+
+    transition: 0.3s;
+
+}
+
+
+.station-card:hover {
+
+    transform: translateY(-4px);
+
+}
+
+
+/* TOP */
+
+.station-top {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    margin-bottom: 12px;
+
+}
+
+
+/* STATION NAME */
+
+.station-name {
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    color: #0077B6;
+
+    margin: 0;
+
+    line-height: 1.4;
+
+}
+
+
+/* ACTIVE BADGE */
+
+.station-badge {
+
+    background: #EAF9FF;
+
+    color: #0077B6;
+
+    padding: 5px 12px;
+
+    border-radius: 12px;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+}
+
+
+/* INFO */
+
+.station-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+}
+
+
+/* INFO ITEM */
+
+.station-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 13px;
+
+    color: #555;
+
+    line-height: 1.5;
+
+}
+
+
+/* ICON */
+
+.station-item i {
+
+    color: #0096C7;
+
+    font-size: 14px;
+
+}
+
+
+/* ===================================================== */
+/* EMPTY RESULT */
+/* ===================================================== */
+
+.empty-result {
+
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 28px;
+
+    text-align: center;
+
+    color: #666;
+
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+
+}
+
+
+/* ===================================================== */
+/* RESPONSIVE */
+/* ===================================================== */
+
+@media(max-width:768px) {
+
+    .nearby-station-list {
+
+        padding-bottom: 120px;
+
+    }
+
+}
+
+@media(min-width:992px) {
+
+    .modern-bottom-nav {
+
+        max-width: 600px;
+
+        left: 50%;
+
+        transform: translateX(-50%);
+
+        border-radius: 30px;
+
+    }
+
+}
+
+@media(min-width:992px) {
+
+    body {
+
+        background: #DDF6FD;
+
+        padding: 30px;
+
+    }
+
+    .phone-container {
+
+        max-width: 1200px;
+
+        border-radius: 35px;
+
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+
+        padding-left: 25px;
+
+        padding-right: 25px;
+
+    }
+
+}

@@ -1,0 +1,29 @@
+{
+    "name": "airCare",
+    "short_name": "airCare",
+    "description": "Smart Air Pollution Awareness Application",
+    "start_url": "pages/home.html",
+    "display": "standalone",
+    "background_color": "#DDF6FD",
+    "theme_color": "#0077B6",
+    "orientation": "portrait",
+    "scope": "./",
+    "lang": "en-MY",
+
+    "icons": [
+
+        {
+            "src": "images/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+
+        {
+            "src": "images/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+
+    ]
+
+}

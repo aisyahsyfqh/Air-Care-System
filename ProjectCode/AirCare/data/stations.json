@@ -1,0 +1,202 @@
+[
+{
+"name": "Kuala Terengganu Station",
+"agency": "Department of Environment (DOE)",
+"state": "Terengganu",
+"city": "Kuala Terengganu",
+"contact": "+609-6231234",
+"lat": 5.3117,
+"lng": 103.1324
+},
+
+{
+    "name": "Paka Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Terengganu",
+    "city": "Dungun",
+    "contact": "+609-8456789",
+    "lat": 4.6375,
+    "lng": 103.4368
+},
+
+{
+    "name": "Kemaman Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Terengganu",
+    "city": "Kemaman",
+    "contact": "+609-8591020",
+    "lat": 4.2265,
+    "lng": 103.4214
+},
+
+{
+    "name": "Cheras Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Selangor",
+    "city": "Cheras",
+    "contact": "+603-91324567",
+    "lat": 3.1042,
+    "lng": 101.7244
+},
+
+{
+    "name": "Petaling Jaya Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Selangor",
+    "city": "Petaling Jaya",
+    "contact": "+603-79551234",
+    "lat": 3.1027,
+    "lng": 101.6033
+},
+
+{
+    "name": "Shah Alam Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Selangor",
+    "city": "Shah Alam",
+    "contact": "+603-55192344",
+    "lat": 3.0733,
+    "lng": 101.5185
+},
+
+{
+    "name": "Pasir Gudang Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Johor",
+    "city": "Pasir Gudang",
+    "contact": "+607-2517788",
+    "lat": 1.4686,
+    "lng": 103.9031
+},
+
+{
+    "name": "Johor Bahru Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Johor",
+    "city": "Johor Bahru",
+    "contact": "+607-2234567",
+    "lat": 1.4927,
+    "lng": 103.7414
+},
+
+{
+    "name": "Kuantan Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Pahang",
+    "city": "Kuantan",
+    "contact": "+609-5678910",
+    "lat": 3.8077,
+    "lng": 103.3260
+},
+
+{
+    "name": "Temerloh Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Pahang",
+    "city": "Temerloh",
+    "contact": "+609-2967788",
+    "lat": 3.4500,
+    "lng": 102.4170
+},
+
+{
+    "name": "Kota Bharu Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Kelantan",
+    "city": "Kota Bharu",
+    "contact": "+609-7488123",
+    "lat": 6.1254,
+    "lng": 102.2381
+},
+
+{
+    "name": "Ipoh Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Perak",
+    "city": "Ipoh",
+    "contact": "+605-2411122",
+    "lat": 4.5975,
+    "lng": 101.0901
+},
+
+{
+    "name": "Taiping Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Perak",
+    "city": "Taiping",
+    "contact": "+605-8084455",
+    "lat": 4.8500,
+    "lng": 100.7333
+},
+
+{
+    "name": "Alor Setar Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Kedah",
+    "city": "Alor Setar",
+    "contact": "+604-7332211",
+    "lat": 6.1248,
+    "lng": 100.3678
+},
+
+{
+    "name": "Sungai Petani Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Kedah",
+    "city": "Sungai Petani",
+    "contact": "+604-4215566",
+    "lat": 5.6470,
+    "lng": 100.4877
+},
+
+{
+    "name": "Pulau Pinang Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Penang",
+    "city": "George Town",
+    "contact": "+604-2619988",
+    "lat": 5.4141,
+    "lng": 100.3288
+},
+
+{
+    "name": "Seremban Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Negeri Sembilan",
+    "city": "Seremban",
+    "contact": "+606-7654433",
+    "lat": 2.7297,
+    "lng": 101.9381
+},
+
+{
+    "name": "Kuching Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Sarawak",
+    "city": "Kuching",
+    "contact": "+6082-441122",
+    "lat": 1.5533,
+    "lng": 110.3592
+},
+
+{
+    "name": "Miri Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Sarawak",
+    "city": "Miri",
+    "contact": "+6085-432211",
+    "lat": 4.3995,
+    "lng": 113.9914
+},
+
+{
+    "name": "Kota Kinabalu Station",
+    "agency": "Department of Environment (DOE)",
+    "state": "Sabah",
+    "city": "Kota Kinabalu",
+    "contact": "+6088-212345",
+    "lat": 5.9804,
+    "lng": 116.0735
+}
+
+]

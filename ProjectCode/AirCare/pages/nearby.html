@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+
+        <meta name="viewport"
+            content="width=device-width, initial-scale=1.0">
+
+        <title>airCare - Nearby Stations</title>
+
+        <!-- BOOTSTRAP ICONS -->
+
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+        <!-- LEAFLET MAP -->
+
+        <link rel="stylesheet"
+            href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+        <!-- CSS -->
+
+        <link rel="stylesheet"
+            href="../css/style.css">
+
+        <link rel="manifest"
+            href="../manifest.json">
+
+    </head>
+
+    <body>
+
+        <div class="phone-container">
+
+            <header class="top-profile-bar">
+
+                <a href="home.html"
+                    class="back-btn">
+
+                    <i class="bi bi-chevron-left"></i>
+
+                </a>
+
+                <h3>
+
+                    Nearby Stations
+
+                </h3>
+
+                <div class="top-report-icon">
+
+                    <i class="bi bi-geo-alt-fill"></i>
+
+                </div>
+
+            </header>
+
+            <!-- SEARCH -->
+
+            <div class="nearby-search-wrapper">
+
+                <div class="nearby-search-box">
+
+                    <i class="bi bi-search"></i>
+
+                    <input type="text"
+                        id="search-station"
+                        class="nearby-search-input"
+                        placeholder="Search state, city or station...">
+
+                </div>
+
+            </div>
+
+            <!-- MAP -->
+
+            <div class="nearby-map-wrapper">
+
+                <div id="nearbyMap"></div>
+
+            </div>
+
+            <!-- GPS BUTTON -->
+
+            <div class="nearby-gps-wrapper">
+
+                <button id="btn-location"
+                    class="login-btn nearby-btn">
+
+                    <i class="bi bi-crosshair"></i>
+
+                    Scan My GPS Location
+
+                </button>
+
+                <p id="nearby-status"
+                    class="nearby-status-text">
+
+                    Search location or scan GPS to discover nearby air quality
+                    monitoring stations.
+
+                </p>
+
+            </div>
+
+            <!-- RESULT TITLE -->
+
+            <div class="quick-title">
+
+                <h3>
+
+                    Nearby Monitoring Stations
+
+                </h3>
+
+            </div>
+
+            <!-- STATION LIST -->
+
+            <main class="nearby-station-list"
+                id="stations-list">
+
+                <!-- DEFAULT -->
+
+                <div class="empty-result">
+
+                    <i class="bi bi-broadcast-pin"
+                        style="
+                font-size:40px;
+                color:#0096C7;
+                margin-bottom:12px;
+                display:block;
+                "></i>
+
+                    <h5 style="color:#0077B6;">
+
+                        Monitoring System Ready
+
+                    </h5>
+
+                    <p style="
+                font-size:13px;
+                color:#666;
+                line-height:1.6;
+                margin:8px 0 0;
+                ">
+
+                        Search for a location or scan your GPS to find nearby
+                        air quality monitoring stations in Malaysia.
+
+                    </p>
+
+                </div>
+
+            </main>
+
+            <!-- BOTTOM NAVIGATION -->
+
+            <div class="modern-bottom-nav">
+
+                <!-- HOME -->
+
+                <a href="home.html"
+                    class="modern-nav active-modern-nav">
+
+                    <i class="bi bi-house-fill"></i>
+
+                    <span>Home</span>
+
+                </a>
+
+                <!-- DASHBOARD -->
+
+                <a href="dashboard.html"
+                    class="modern-nav">
+
+                    <i class="bi bi-bar-chart-fill"></i>
+
+                    <span>Dashboard</span>
+
+                </a>
+
+                <!-- POLLUTION MAP -->
+
+                <a href="map.html"
+                    class="modern-nav middle-nav">
+
+                    <i class="bi bi-cloud-haze2-fill"></i>
+
+                </a>
+
+                <!-- COMMUNITY -->
+
+                <a href="community-feed.html"
+                    class="modern-nav">
+
+                    <i class="bi bi-people-fill"></i>
+
+                    <span>Community</span>
+
+                </a>
+
+                <!-- PROFILE -->
+
+                <a href="profile.html"
+                    class="modern-nav">
+
+                    <i class="bi bi-person-fill"></i>
+
+                    <span>Profile</span>
+
+                </a>
+
+            </div>
+
+            <script
+                src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+            <script src="../js/nearby.js"></script>
+<script>
+
+if("serviceWorker" in navigator){
+
+    navigator.serviceWorker.register(
+        "/service-worker.js"
+    )
+
+    .then((registration) => {
+
+        console.log(
+            "Service Worker Registered",
+            registration
+        );
+
+    })
+
+    .catch((error) => {
+
+        console.log(
+            "Service Worker Failed",
+            error
+        );
+
+    });
+
+}
+
+</script>
+        </body>
+
+    </html>

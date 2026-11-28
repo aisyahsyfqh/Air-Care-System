@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport"
+            content="width=device-width, initial-scale=1.0">
+
+        <title>State Comparison - airCare</title>
+
+        <!-- GOOGLE FONT -->
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet">
+
+        <!-- BOOTSTRAP -->
+
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+
+        <!-- BOOTSTRAP ICONS -->
+
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+        <!-- CSS -->
+
+        <link rel="stylesheet"
+            href="../css/style.css">
+
+        <link rel="manifest"
+            href="../manifest.json">
+
+        <!-- CHART -->
+
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    </head>
+
+    <body>
+
+        <div class="phone-container">
+
+            <!-- TOP BAR -->
+
+            <header class="top-profile-bar">
+
+                <!-- BACK -->
+
+                <a href="dashboard.html"
+                    class="back-btn">
+
+                    <i class="bi bi-chevron-left"></i>
+
+                </a>
+
+                <!-- TITLE -->
+
+                <h3>
+
+                    State Comparison
+
+                </h3>
+
+                <!-- ICON -->
+
+                <div class="top-report-icon">
+
+                    <i class="bi bi-bar-chart-fill"></i>
+
+                </div>
+
+            </header>
+
+            <!-- SELECT STATES -->
+
+            <div class="profile-card">
+
+                <h5 class="mb-3">
+
+                    Compare States
+
+                </h5>
+
+                <!-- STATE 1 -->
+
+                <select id="state1"
+                    class="form-select mb-3">
+
+                    <option value="Selangor">Selangor</option>
+                    <option value="Johor">Johor</option>
+                    <option value="Kedah">Kedah</option>
+                    <option value="Penang">Penang</option>
+                    <option value="Perak">Perak</option>
+                    <option value="Kelantan">Kelantan</option>
+                    <option value="Terengganu">Terengganu</option>
+                    <option value="Pahang">Pahang</option>
+                    <option value="Sabah">Sabah</option>
+                    <option value="Sarawak">Sarawak</option>
+
+                </select>
+
+                <!-- STATE 2 -->
+
+                <select id="state2"
+                    class="form-select mb-3">
+
+                    <option value="Johor">Johor</option>
+                    <option value="Selangor">Selangor</option>
+                    <option value="Kedah">Kedah</option>
+                    <option value="Penang">Penang</option>
+                    <option value="Perak">Perak</option>
+                    <option value="Kelantan">Kelantan</option>
+                    <option value="Terengganu">Terengganu</option>
+                    <option value="Pahang">Pahang</option>
+                    <option value="Sabah">Sabah</option>
+                    <option value="Sarawak">Sarawak</option>
+
+                </select>
+
+                <!-- BUTTON -->
+
+                <button id="compareBtn"
+                    class="login-btn w-100">
+
+                    Compare States
+
+                </button>
+
+            </div>
+
+            <!-- SUMMARY -->
+
+            <div class="container-fluid px-4 mt-3">
+
+                <div class="row g-3">
+
+                    <!-- STATE A -->
+
+                    <div class="col-6">
+
+                        <div class="modern-menu-card">
+
+                            <h6 id="stateAName">
+
+                                Selangor
+
+                            </h6>
+
+                            <p>
+
+                                Average AQI
+
+                            </p>
+
+                            <h3 id="stateAAvg">
+
+                                --
+
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+                    <!-- STATE B -->
+
+                    <div class="col-6">
+
+                        <div class="modern-menu-card">
+
+                            <h6 id="stateBName">
+
+                                Johor
+
+                            </h6>
+
+                            <p>
+
+                                Average AQI
+
+                            </p>
+
+                            <h3 id="stateBAvg">
+
+                                --
+
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- CHART -->
+
+            <div class="profile-card mt-4">
+
+                <h5 class="mb-3">
+
+                    AQI Trend Comparison
+
+                </h5>
+
+                <canvas id="comparisonChart"></canvas>
+
+            </div>
+
+            <!-- RESULT -->
+
+            <div class="health-warning mx-4 mt-4">
+
+                <div class="warning-icon">
+
+                    <i class="bi bi-award-fill"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+
+                        Cleaner State
+
+                    </strong>
+
+                    <p id="comparisonResult">
+
+                        Loading comparison...
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- SPACING -->
+
+            <div style="height:120px"></div>
+
+            <!-- BOTTOM NAVIGATION -->
+            <div class="modern-bottom-nav">
+
+                <!-- HOME -->
+
+                <a href="home.html"
+                    class="modern-nav">
+
+                    <i class="bi bi-house-fill"></i>
+
+                    <span>Home</span>
+
+                </a>
+
+                <!-- DASHBOARD -->
+
+                <a href="dashboard.html"
+                    class="modern-nav">
+
+                    <i class="bi bi-bar-chart-fill"></i>
+
+                    <span>Dashboard</span>
+
+                </a>
+
+                <!-- MAP -->
+
+                <a href="map.html"
+                    class="modern-nav middle-nav">
+
+                    <i class="bi bi-cloud-haze2-fill"></i>
+
+                </a>
+
+                <!-- COMPARE -->
+
+                <a href="state-comparison.html"
+                    class="modern-nav active-modern-nav">
+
+                    <i class="bi bi-graph-up"></i>
+
+                    <span>Compare</span>
+
+                </a>
+
+                <!-- PROFILE -->
+
+                <a href="profile.html"
+                    class="modern-nav">
+
+                    <i class="bi bi-person-fill"></i>
+
+                    <span>Profile</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <script src="../js/comparison.js"></script>
+        <script>
+
+if("serviceWorker" in navigator){
+
+    navigator.serviceWorker.register(
+        "/service-worker.js"
+    )
+
+    .then((registration) => {
+
+        console.log(
+            "Service Worker Registered",
+            registration
+        );
+
+    })
+
+    .catch((error) => {
+
+        console.log(
+            "Service Worker Failed",
+            error
+        );
+
+    });
+
+}
+
+</script>
+    </body>
+</html>

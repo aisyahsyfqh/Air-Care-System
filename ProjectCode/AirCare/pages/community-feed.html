@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport"
+            content="width=device-width, initial-scale=1.0">
+
+        <title>airCare - Community Feed</title>
+
+        <!-- BOOTSTRAP ICONS -->
+
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+        <!-- CSS -->
+
+        <link rel="stylesheet"
+            href="../css/style.css">
+
+        <link rel="manifest"
+            href="../manifest.json">
+
+    </head>
+
+    <body>
+
+        <div class="phone-container">
+
+            <!-- HEADER -->
+
+            <header class="top-profile-bar">
+
+                <!-- BACK BUTTON -->
+
+                <a href="home.html"
+                    class="back-btn">
+
+                    <i class="bi bi-chevron-left"></i>
+
+                </a>
+
+                <!-- TITLE -->
+
+                <h3>
+
+                    Community Feed
+
+                </h3>
+
+                <!-- RIGHT ICON -->
+
+                <div class="top-report-icon">
+
+                    🌍
+
+                </div>
+
+            </header>
+
+            <!-- SUBTITLE -->
+
+            <div style="
+            padding:0 22px 18px;
+            margin-top:-2px;
+        ">
+
+                <p style="
+                font-size:12px;
+                color:#6b7c93;
+                line-height:1.5;
+                margin:0;
+            ">
+
+                    Public pollution reports shared by the community
+
+                </p>
+
+            </div>
+
+            <!-- TAB SECTION -->
+
+            <div class="tab-container">
+
+                <a href="community-feed.html"
+                    class="tab-btn active">
+
+                    All Reports
+
+                </a>
+
+                <a href="my-reports.html"
+                    class="tab-btn">
+
+                    My Submissions
+
+                </a>
+
+            </div>
+
+            <!-- FEED -->
+
+            <main class="feed-scroll-area"
+                id="feedContainer">
+
+                <!-- REPORT CARD -->
+
+                <div class="community-card">
+
+                    <!-- TOP -->
+
+                    <div class="card-top-row">
+
+                        <div class="card-location">
+
+                            <i class="bi bi-geo-alt-fill"></i>
+
+                            Pasir Gudang, Johor
+
+                        </div>
+
+                        <div class="status-badge danger-badge">
+
+                            Critical
+
+                        </div>
+
+                    </div>
+
+                    <!-- TIME -->
+
+                    <div class="card-time-marker">
+
+                        Posted 5 minutes ago
+
+                    </div>
+
+                    <!-- IMAGE -->
+
+                    <img src="../images/fire.jpg"
+                        class="community-image"
+                        alt="Pollution Report">
+
+                    <!-- DESCRIPTION -->
+
+                    <div class="card-description">
+
+                        Heavy smoke and strong burning smell detected near
+                        industrial area. Visibility is decreasing rapidly.
+
+                    </div>
+
+                    <!-- ACTIONS -->
+
+                    <div class="community-actions">
+
+                        <button class="action-btn">
+
+                            <i class="bi bi-hand-thumbs-up"></i>
+
+                            Helpful
+
+                        </button>
+
+                        <button class="action-btn">
+
+                            <i class="bi bi-share"></i>
+
+                            Share
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- REPORT CARD -->
+
+                <div class="community-card">
+
+                    <!-- TOP -->
+
+                    <div class="card-top-row">
+
+                        <div class="card-location">
+
+                            <i class="bi bi-geo-alt-fill"></i>
+
+                            Kuala Terengganu
+
+                        </div>
+
+                        <div class="status-badge moderate-badge">
+
+                            Moderate
+
+                        </div>
+
+                    </div>
+
+                    <!-- TIME -->
+
+                    <div class="card-time-marker">
+
+                        Posted 20 minutes ago
+
+                    </div>
+
+                    <!-- IMAGE -->
+
+                    <img src="../images/haze.jpg"
+                        class="community-image"
+                        alt="Haze Report">
+
+                    <!-- DESCRIPTION -->
+
+                    <div class="card-description">
+
+                        Light haze detected this morning around coastal areas.
+                        Outdoor activities still manageable.
+
+                    </div>
+
+                    <!-- ACTIONS -->
+
+                    <div class="community-actions">
+
+                        <button class="action-btn">
+
+                            <i class="bi bi-hand-thumbs-up"></i>
+
+                            Helpful
+
+                        </button>
+
+                        <button class="action-btn">
+
+                            <i class="bi bi-share"></i>
+
+                            Share
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- REPORT CARD -->
+
+                <div class="community-card">
+
+                    <!-- TOP -->
+
+                    <div class="card-top-row">
+
+                        <div class="card-location">
+
+                            <i class="bi bi-geo-alt-fill"></i>
+
+                            Cheras, Kuala Lumpur
+
+                        </div>
+
+                        <div class="status-badge warning-badge">
+
+                            Unhealthy
+
+                        </div>
+
+                    </div>
+
+                    <!-- TIME -->
+
+                    <div class="card-time-marker">
+
+                        Posted 1 hour ago
+
+                    </div>
+
+                    <!-- IMAGE -->
+
+                    <img src="../images/pollution.jpg"
+                        class="community-image"
+                        alt="Pollution Report">
+
+                    <!-- DESCRIPTION -->
+
+                    <div class="card-description">
+
+                        Traffic pollution becoming severe during peak hours.
+                        Sensitive groups advised to wear masks.
+
+                    </div>
+
+                    <!-- ACTIONS -->
+
+                    <div class="community-actions">
+
+                        <button class="action-btn">
+
+                            <i class="bi bi-hand-thumbs-up"></i>
+
+                            Helpful
+
+                        </button>
+
+                        <button class="action-btn">
+
+                            <i class="bi bi-share"></i>
+
+                            Share
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </main>
+
+            <a href="upload-report.html"
+                class="floating-report-btn">
+
+                <i class="bi bi-plus-lg"></i>
+
+            </a>
+
+            <div class="modern-bottom-nav">
+
+                <!-- HOME -->
+
+                <a href="home.html"
+                    class="modern-nav">
+
+                    <i class="bi bi-house-fill"></i>
+
+                    <span>Home</span>
+
+                </a>
+
+                <!-- DASHBOARD -->
+
+                <a href="dashboard.html"
+                    class="modern-nav">
+
+                    <i class="bi bi-bar-chart-fill"></i>
+
+                    <span>Dashboard</span>
+
+                </a>
+
+                <!-- MAP -->
+
+                <a href="map.html"
+                    class="modern-nav middle-nav">
+
+                    <i class="bi bi-cloud-haze2-fill"></i>
+
+                </a>
+
+                <!-- COMMUNITY -->
+
+                <a href="community-feed.html"
+                    class="modern-nav active-modern-nav">
+
+                    <i class="bi bi-people-fill"></i>
+
+                    <span>Community</span>
+
+                </a>
+
+                <!-- PROFILE -->
+
+                <a href="profile.html"
+                    class="modern-nav">
+
+                    <i class="bi bi-person-fill"></i>
+
+                    <span>Profile</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <script src="../js/community.js"></script>
+        <script>
+
+if("serviceWorker" in navigator){
+
+    navigator.serviceWorker.register(
+        "/service-worker.js"
+    )
+
+    .then((registration) => {
+
+        console.log(
+            "Service Worker Registered",
+            registration
+        );
+
+    })
+
+    .catch((error) => {
+
+        console.log(
+            "Service Worker Failed",
+            error
+        );
+
+    });
+
+}
+
+</script>
+
+    </body>
+
+</html>
